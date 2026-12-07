@@ -63,5 +63,5 @@ My hobbies include swimming🏊 and shopping for clothes.
 - Zenn: Coming Soon
 
 ---
-
+One day will be my final sunset, so I'm living every day like it's day one because I don't want any regrets.
 ⭐ Thanks for visiting my profile!
