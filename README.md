@@ -58,9 +58,7 @@ My hobbies include swimming🏊 and shopping for clothes.
 
 ## 📫 Connect With Me
 
-- GitHub: [mingyukim](https://github.com/mingyukim)
-- Portfolio: Coming Soon
-- Zenn: Coming Soon
+- Qiita : https://qiita.com/KoreanDeveloperInTokyo0804
 
 ---
 One day will be my final sunset, so I'm living every day like it's day one because I don't want any regrets.
